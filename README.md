@@ -1,45 +1,39 @@
-# BROTHERHOOD — Learning Operations Universe
+# Brotherhood 3D
 
-An accessible, interactive floating command center connecting learning, code quality, incident handling, security and collaborative decision-making.
+**Explore. Experiment. Build with confidence.**
 
-This is an **independent companion** to [BROOTHERHOOD](https://github.com/Royalpuskar/BROOTHERHOOD), not a claim that the other project repositories or their backends were merged. The original project remains untouched.
+Brotherhood 3D is an interactive learning space where security, software reliability and teamwork become hands-on experiences. Explore floating worlds, experiment with practical tools and understand how digital systems work.
 
-## What is implemented
+## Website
 
-- Keyboard-accessible floating cards with optional 3D pointer parallax and reduced-motion support.
-- A local release-evidence workflow with SHA-256 digest verification in supported browsers.
-- A threat-response exercise with explanations, not a live security detector.
-- A trust-network visualizer and shortest-path exploration.
-- An incident handoff board with exportable JSON and local-only persistence.
-- An agent decision matrix with visible votes and configurable approval thresholds.
-- Links to authentic existing BROOTHERHOOD educational experiences.
+- [Brotherhood 3D — website](https://royalpuskar.github.io/Brotherhood-3D/) — pending GitHub Pages activation.
+- [Original BROOTHERHOOD learning universe](https://royalpuskar.github.io/BROOTHERHOOD/) — existing companion website.
 
-## Run locally
+## Explore the worlds
 
-Serve the repository root using any static HTTP server. Example: `python3 -m http.server 4173`. Open http://localhost:4173. No build step, account, proprietary API key, or remote backend is needed.
+| World | Experience |
+| --- | --- |
+| Release Evidence | Generate and verify SHA-256 digests. |
+| Phantom Protocol | Practice responding to suspicious messages. |
+| TrustGraph | Discover shortest paths through a sample network. |
+| Incident Handoff | Organize simulated incidents and export your notes. |
+| Agent Accord | Explore transparent voting and approval rules. |
+| BROOTHERHOOD | Visit the original educational universe. |
 
-Run JavaScript unit checks using `npm test` (Node.js 20+). Continuous integration runs the same tests.
+## Design
 
-## Limitations
+Floating dimensional objects, cyan and violet lighting, glass panels, responsive layouts, keyboard navigation and reduced-motion support.
 
-The operations modules are self-contained educational prototypes. They do not represent live Qodo, Neo4j, Kiro, Cognizant, GenHacks, external AI, or incident-management service integrations. Do not portray them as sponsor integrations. Source concepts are acknowledged; sponsor eligibility and hackathon participation remain unverified.
+## Get started
 
-No competition submission, registration, award, or deployment is asserted by this repository. Any event-specific AI-assisted development and pre-existing code must be disclosed when required by its official rules.
+Clone this repository and run `python3 -m http.server 4173` from its root. Visit http://localhost:4173. Run `npm test` with Node.js 20+ to check the browser modules.
 
-## Related work
+## Project background
 
-[Original BROOTHERHOOD](https://github.com/Royalpuskar/BROOTHERHOOD) · [Release Evidence](https://github.com/Royalpuskar/release-evidence) · [Phantom Protocol](https://github.com/Royalpuskar/phantom-protocol) · [TrustGraph](https://github.com/Royalpuskar/trustgraph-relate) · [Incident Handoff Lab](https://github.com/Royalpuskar/incident-handoff-lab) · [Agent Accord](https://github.com/Royalpuskar/agent-accord)
+This project is a companion to [BROOTHERHOOD](https://github.com/Royalpuskar/BROOTHERHOOD). The five operations exercises are local educational prototypes, not live sponsor integrations. The complete original source migration is not finished. Pre-existing work and AI-assisted development must be disclosed as required by the applicable competition rules. Eligibility and registration are not verified.
 
-See [SUBMISSION.md](SUBMISSION.md) for a factual demonstration script and disclosures.
+See [SUBMISSION.md](SUBMISSION.md) for demonstration details and disclosures.
 
-## Publish this website (GitHub Pages)
+## Hosting
 
-This is a static website: its entrypoint is `index.html` at the repository root. **GitHub Pages must first be enabled by a repository administrator.**
-
-1. Visit https://github.com/Royalpuskar/Brotherhood-3D/settings/pages while signed in.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Choose **main** and **/(root)**, then click **Save**. Leave **Custom domain** empty.
-4. Check the **pages build and deployment** run at https://github.com/Royalpuskar/Brotherhood-3D/actions.
-5. After a successful publication, open https://royalpuskar.github.io/Brotherhood-3D/.
-
-The repo's workflow only validates files. Earlier automated attempts to create the Pages site failed with `Resource not accessible by integration`; committing a workflow cannot replace the admin activation step.
+Enable GitHub Pages in [repository settings](https://github.com/Royalpuskar/Brotherhood-3D/settings/pages): select Deploy from a branch, main, /(root), and Save. Leave the custom domain empty. The integration cannot activate Pages itself. Check [Actions](https://github.com/Royalpuskar/Brotherhood-3D/actions) for publication status.
