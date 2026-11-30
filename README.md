@@ -31,3 +31,15 @@ No competition submission, registration, award, or deployment is asserted by thi
 [Original BROOTHERHOOD](https://github.com/Royalpuskar/BROOTHERHOOD) · [Release Evidence](https://github.com/Royalpuskar/release-evidence) · [Phantom Protocol](https://github.com/Royalpuskar/phantom-protocol) · [TrustGraph](https://github.com/Royalpuskar/trustgraph-relate) · [Incident Handoff Lab](https://github.com/Royalpuskar/incident-handoff-lab) · [Agent Accord](https://github.com/Royalpuskar/agent-accord)
 
 See [SUBMISSION.md](SUBMISSION.md) for a factual demonstration script and disclosures.
+
+## Publish this website (GitHub Pages)
+
+This is a static website: its entrypoint is `index.html` at the repository root. **GitHub Pages must first be enabled by a repository administrator.**
+
+1. Visit https://github.com/Royalpuskar/Brotherhood-3D/settings/pages while signed in.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Choose **main** and **/(root)**, then click **Save**. Leave **Custom domain** empty.
+4. Check the **pages build and deployment** run at https://github.com/Royalpuskar/Brotherhood-3D/actions.
+5. After a successful publication, open https://royalpuskar.github.io/Brotherhood-3D/.
+
+The repo's workflow only validates files. Earlier automated attempts to create the Pages site failed with `Resource not accessible by integration`; committing a workflow cannot replace the admin activation step.
