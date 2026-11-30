@@ -1,0 +1,9 @@
+{
+  "name": "brotherhood-universe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Accessible learning operations companion to BROOTHERHOOD",
+  "scripts": { "test": "node --test tests/*.test.js", "check": "node --check app.js && node --check modules.js", "verify": "npm run check && npm test" },
+  "engines": { "node": ">=20" }
+}
