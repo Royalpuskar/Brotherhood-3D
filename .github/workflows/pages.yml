@@ -1,28 +1,26 @@
-name: Publish BROTHERHOOD website
+# GitHub Pages can publish this static project directly from main.
+# Enable it once under Settings > Pages > Build and deployment:
+# Source: Deploy from a branch; Branch: main; Folder: /(root).
+#
+# This workflow is intentionally not a deployment workflow. It verifies that
+# the root entrypoint and source modules exist without creating a competing
+# GitHub Actions Pages deployment.
+name: Check static site for branch publishing
 on:
   push:
     branches: [main]
-  workflow_dispatch:
+  pull_request:
 permissions:
   contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Check required website files
+        run: |
+          test -s index.html
+          test -s styles.css
+          test -s app.js
+          test -s modules.js
+          test -z "$(find . -name CNAME -type f -print -quit)"
